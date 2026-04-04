@@ -9,7 +9,7 @@ id = "artifacts/mockup-sandbox"
 [deployment]
 router = "application"
 deploymentTarget = "static"
-publicDir = "dist"
+publicDir = "artifacts/web/dist/public"
 
 [deployment.postBuild]
 args = ["pnpm", "store", "prune"]
