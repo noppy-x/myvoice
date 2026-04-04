@@ -18,7 +18,7 @@ localPort = 22333
 run = "pnpm --filter @workspace/web run dev"
 
 [services.production]
-build = [ "pnpm", "--filter", "@workspace/web", "run", "build" ]
+build = ["sh", "-c", "pnpm install --frozen-lockfile && pnpm --filter @workspace/web run build"]
 publicDir = "artifacts/web/dist/public"
 serve = "static"
 
