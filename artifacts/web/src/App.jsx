@@ -134,7 +134,11 @@ async function speakText(text, voiceId) {
 }
 
 export default function MyVoice() {
-  const [screen, setScreen] = useState("splash");
+  const [screen, setScreen] = useState(
+    localStorage.getItem("myvoice_id") || localStorage.getItem("myvoice_generated_id")
+      ? "main"
+      : "splash"
+  );
   const [step, setStep] = useState(0);
   const [answers, setAnswers] = useState({});
   const [activeTab, setActiveTab] = useState("About Me");
